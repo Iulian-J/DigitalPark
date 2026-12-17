@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="Login.css">
+    <title>Sign In - Digital Park</title>
+</head>
+
+<body>
+
+    <section class="login-page">
+
+        <img class="back-image" src="images/fundal_site_hero.png" alt="">
+
+        <div class="nav-bar">
+
+            <ul>
+                <li><a href="DigitalPark.html#home">Home</a></li>
+                <li><a href="DigitalPark.html#topics">Topics</a></li>
+                <li><a href="DigitalPark.html#steps">Steps</a></li>
+                <li><a href="DigitalPark.html#contact">Contact</a></li>
+            </ul>
+
+            <div>
+                <img class="logo-park" src="images/digital-park-logo.png" alt="Digital Park">
+            </div>
+
+            <div class="SignBTN">Sign In</div>
+
+        </div>
+
+        <div class="login-box">
+
+            <p class="P1-L">Welcome back</p>
+
+            <h1 class="H1-L">Sign In</h1>
+
+            
+
+                <div class="field">
+
+                    <label for="username">Username</label>
+
+                    <input
+                        type="text"
+                        id="username"
+                        name="username"
+                        placeholder="Your username"
+                        pattern="[a-zA-Z0-9_]{3,20}"
+                        title="Username must contain 3 to 20 letters, numbers or underscores"
+                        autocomplete="username"
+                        required>
+
+                </div>
+
+                <div class="field">
+
+                    <label for="password">Password</label>
+
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        placeholder="Your password"
+                        autocomplete="current-password"
+                        required>
+
+                </div>
+
+                <button class="loginBTN" type="submit">
+                    Sign In
+                </button>
+
+            </form>
+
+            <p class="signup-text">
+                Don't have an account? <a href="SignUp.html">Sign up</a>
+            </p>
+
+        </div>
+
+    </section>
+
+</body>
+
+</html>
